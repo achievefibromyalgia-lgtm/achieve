@@ -1,0 +1,24 @@
+{
+  "name": "n8n-nodes-ai-assistant",
+  "version": "1.0.0",
+  "description": "AI Assistant nodes for n8n - ChatGPT, Claude, Gemini integration",
+  "keywords": ["n8n", "n8n-nodes", "ai", "chatgpt", "claude", "automation"],
+  "license": "MIT",
+  "homepage": "https://github.com/achievefibromyalgia-lgtm/n8n-nodes-ai-assistant",
+  "author": {
+    "name": "AI Assistant",
+    "email": "hello@aiassistant.dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/achievefibromyalgia-lgtm/n8n-nodes-ai-assistant.git"
+  },
+  "main": "index.js",
+  "n8n": {
+    "n8nNodesType": "instance",
+    "nodeVersion": "1.0.0"
+  },
+  "dependencies": {
+    "n8n-core": "*"
+  }
+}
